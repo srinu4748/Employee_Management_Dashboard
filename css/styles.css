@@ -1,0 +1,127 @@
+/* ================= GLOBAL ================= */
+
+body{
+    margin: 0;
+    font-family: Arial;
+    background:#f5f7fb;
+}
+
+/* Only apply when dashboard is visible */
+#mainApp{
+    padding-top:70px;
+}
+
+/* ================= AUTH (LOGIN / SIGNUP) ================= */
+
+.auth-container {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #2c3e50, #3b82f6);
+}
+
+.auth-card {
+    width: 350px;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+}
+
+.icon-box {
+    width: 50px;
+    height: 50px;
+    background: #3b82f6;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    margin: 10px auto;
+    font-size: 20px;
+}
+
+/* ================= CARDS ================= */
+
+.card{
+    border:none;
+    border-radius:12px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.08);
+}
+
+/* ================= DASHBOARD ================= */
+
+.dashboard-card{
+    border-top:5px solid;
+}
+
+.total-card{ border-top-color:#2563eb; }
+.active-card{ border-top-color:#16a34a; }
+.inactive-card{ border-top-color:#dc2626; }
+.dept-card{ border-top-color:#f59e0b; }
+
+.icon{
+    font-size:26px;
+    opacity:.6;
+}
+
+/* ================= AVATAR ================= */
+
+.avatar{
+    width:40px;
+    height:40px;
+    border-radius:50%;
+    background:#2563eb;
+    color:white;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-weight:bold;
+}
+
+/* ================= PROGRESS / DEPARTMENT ================= */
+
+.progress{
+    height:6px;
+    background:#e5e7eb;
+}
+
+.progress-bar{
+    background:#2563eb;
+}
+
+.department-item{
+    display:flex;
+    align-items:center;
+    margin-bottom:10px;
+}
+
+/* ================= RECENT EMPLOYEES ================= */
+
+.recent-item{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:8px 0;
+    border-bottom:1px solid #eee;
+}
+
+.department-item{
+    display:flex;
+    align-items:center;
+    margin-bottom:10px;
+    font-size:14px;
+}
+
+td:nth-child(8) {
+    white-space: nowrap;
+}
+
+td:nth-child(10) {
+    white-space: nowrap;
+}
+
+.nowrap {
+    white-space: nowrap;
+}
